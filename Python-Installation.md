@@ -1,5 +1,5 @@
-# Installing Python and Required Modules
-The instructions shown here will guide you through the installation of Python and all the required modules that we'll be using for this class.
+# Installing Python and Related Tools
+The instructions shown here will guide you through the installation of Python and related module management tools that we'll be using for this class.
 
 ## Python
 1. [Download](https://www.python.org/download/releases/2.7.8/) and install python 2.7.8 
