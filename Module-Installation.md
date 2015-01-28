@@ -2,6 +2,11 @@
 Modules extend functionality in Python.
 Many modules may be installed via module installation tools such as PIP and Easy Install.
 ## Installing Modules
+After following the steps over in the [Python Installation Page](Python Installation), you should have what you need to install modules via easy_install and pip. To do this, simply open the command prompt and type:
+```easy_install XXX```
+or 
+```pip XXX```
+The module installer then should take over, searching the [Python Package Index](https://pypi.python.org/pypi) for matching module names, downloading the most recent version, and installing it to your Python library along with any required dependencies.
 
 ## Modules to Install for This Class
 ###[beautifulsoup4](http://www.crummy.com/software/BeautifulSoup/)
