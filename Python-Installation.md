@@ -22,8 +22,8 @@ The instructions shown here will guide you through the installation of Python an
 1. [Download](https://pypi.python.org/pypi/setuptools) and run ez_setup, the documentation for which may be found [here](https://pythonhosted.org/setuptools/easy_install.html). The recommended way to bootstrap setuptools on any system is to download ez_setup.py and run it using the target Python environment. To do this:
   * [Download the setup python script](https://bootstrap.pypa.io/ez_setup.py), saving it to your desktop.
   * Holding down the SHIFT key, RIGHT-CLICK on your desktop and select "Open Command Window Here". This will open a command prompt with the directory set to the folder containing all the items on your computer's desktop, as seen in the image below.
-  * [[open_command_window_here]]
-  * type the following command: ```python ez_setup.py```
+  * [[images/open_command_window_here.png]]
+  * In the command prompt, type the following command: ```python ez_setup.py```
 
  
 2. easy_install pip (python installs python)
