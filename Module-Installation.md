@@ -8,6 +8,8 @@ or
 ```pip XXX```
 The module installer then should take over, searching the [Python Package Index](https://pypi.python.org/pypi) for matching module names, downloading the most recent version, and installing it to your Python library along with any required dependencies.
 
+[[images/easy_install_decodes.png]]
+
 ## Modules to Install for This Class
 ###[beautifulsoup4](http://www.crummy.com/software/BeautifulSoup/)
 Beautiful Soup is a Python library designed for quick turnaround projects like screen-scraping. 
