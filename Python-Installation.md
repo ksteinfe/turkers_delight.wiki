@@ -27,14 +27,15 @@ The instructions shown here will guide you through the installation of Python an
   * Time to test this out: as described above, holding down the SHIFT key, RIGHT-CLICK **on your desktop** and select "Open Command Window Here". This will open a command prompt with the directory set to the folder containing all the items on your computer's desktop.
   * In the command prompt window, type ```python```. You should again see three greater-than signs which indicate that you are now communicating with the Python shell. Try to check your PYTHONPATH variable, as seen below. If this works, you've successfully appended system paths to the Python interpreter!
   * [[images/python_test_desktop.gif]]
+
 ## Module Installers
 1. [Download](https://pypi.python.org/pypi/setuptools) and run ez_setup, the documentation for which may be found [here](https://pythonhosted.org/setuptools/easy_install.html). The recommended way to bootstrap setuptools on any system is to download ez_setup.py and run it using the target Python environment. To do this:
   * [Download the setup python script](https://bootstrap.pypa.io/ez_setup.py), saving it to your desktop.
   * As we've done before, holding down the SHIFT key, RIGHT-CLICK **on your desktop** and select "Open Command Window Here". This will open a command prompt with the directory set to the folder containing all the items on your computer's desktop.
-  * In the command prompt, type the following command: ```python ez_setup.py```
-
+  * In the command prompt, type the following command: ```python ez_setup.py```, which should do all kinds of crazy stuff and produce all kinds of crazy messages.
+  * Look through the crazy messages that result from the step above. If you find the word ERROR or something similar, then something went wrong. Otherwise, great!
  
-2. easy_install pip (python installs python)
+2. Open a command prompt anywhere (as described above), and type the following command: ```easy_install pip``` 
 
 
  https://pythonhosted.org/setuptools/easy_install.html
