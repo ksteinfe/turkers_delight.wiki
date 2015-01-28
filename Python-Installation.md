@@ -1,4 +1,4 @@
-# Installing Python and Related Tools
+# Installing Python and Module Management Tools
 The instructions shown here will guide you through the installation of Python and related module management tools that we'll be using for this class.
 
 ## Python
@@ -22,9 +22,3 @@ The instructions shown here will guide you through the installation of Python an
 1. [Download](https://pypi.python.org/pypi/setuptools) and run ez_setup, the documentation for which may be found [here](https://pythonhosted.org/setuptools/easy_install.html)
 2. easy_install pip (python installs python)
  
-## Dependencies
-1. easy_install selenium (project site http://docs.seleniumhq.org/projects/webdriver/)
-2. easy_install pillow (project site https://pillow.readthedocs.org/ source on git )
-3. easy_install beautifulsoup4 (project site http://www.crummy.com/software/BeautifulSoup/)
-4. easy_install lxml (additional parser for beautiful soup)
-5. easy_install html5parser (additional parser for beautiful soup)
